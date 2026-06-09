@@ -1,0 +1,7 @@
+{
+  "name": "Way4 FAQ",
+  "slug": "w4-faq",
+  "category": "Way4Tech",
+  "sequence": 110,
+  "description": "FAQ accordion: left intro column + right list of details/summary expandable items."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "react-portfolio-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React/Next.js theme for the Way4Tech portfolio site. components/sections/*.jsx are the source of truth; `npm run build:sections` renders them to sections/* which the portal imports as editable drag-drop blocks. Replicates the way4tech.com design (Odoo purple + teal accent) with 15 reusable section components including a fully-configurable ContactForm.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "build:sections": "node scripts/build-sections.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.23.1"
+  }
+}

@@ -1,0 +1,8 @@
+.w4-products-grid { gap: 20px; }
+.w4-product-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.w4-product-card:hover { text-decoration: none; }
+.w4-product-cat { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--primary); }
+.w4-product-title { margin: 6px 0 8px; font-size: 1.15rem; }
+.w4-product-tagline { color: var(--ink-600); font-size: .92rem; line-height: 1.55; margin: 0; flex: 1; }
+.w4-product-link { margin-top: 16px; font-size: .88rem; font-weight: 600; color: var(--primary); }
+.w4-product-card:hover .w4-product-link { color: var(--primary-dark); }

@@ -1,0 +1,17 @@
+.w4-cta-card {
+  position: relative; overflow: hidden;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-lg);
+  padding: clamp(36px, 6vw, 64px);
+  color: #fff;
+}
+.w4-cta-glow {
+  position: absolute; border-radius: 50%; filter: blur(60px);
+  pointer-events: none;
+}
+.w4-cta-glow-1 { right: -80px; top: -80px; width: 280px; height: 280px; background: rgba(0,160,157,0.3); }
+.w4-cta-glow-2 { left: -40px; bottom: -64px; width: 240px; height: 240px; background: rgba(255,255,255,0.1); }
+.w4-cta-content { position: relative; max-width: 720px; }
+.w4-cta-heading { color: #fff; margin: 0; }
+.w4-cta-sub { margin-top: 16px; color: var(--brand-100); }
+.w4-cta-buttons { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }

@@ -1,0 +1,7 @@
+{
+  "name": "Way4 Contact Form (dynamic)",
+  "slug": "w4-contact-form",
+  "category": "Way4Tech",
+  "sequence": 130,
+  "description": "Fully configurable contact form. Edit endpoint URL, HTTP method, headers (JSON), payload template (JSON with {{field}} substitution), source tag, success/error messages, team_id. Default posts to portal.way4tech.com lead API."
+}

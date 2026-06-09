@@ -1,0 +1,13 @@
+.w4-solutions { background: var(--gradient-primary); color: #fff; }
+.w4-solutions h2, .w4-solutions h3 { color: #fff; }
+.w4-solutions-eyebrow { color: var(--brand-200); }
+.w4-solutions-lede { color: var(--brand-100); }
+
+.w4-solution-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.w4-solution-card:hover { text-decoration: none; }
+.w4-solution-head { display: flex; align-items: center; gap: 12px; }
+.w4-solution-icon { font-size: 1.6rem; }
+.w4-solution-title { margin: 0; font-size: 1.1rem; }
+.w4-solution-tagline { margin-top: 12px; color: var(--brand-100); font-size: .92rem; line-height: 1.55; flex: 1; }
+.w4-solution-link { margin-top: 16px; font-size: .88rem; font-weight: 600; color: var(--accent-300); }
+.w4-solution-card:hover .w4-solution-link { color: #7fd9d7; }

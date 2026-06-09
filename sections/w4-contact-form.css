@@ -1,0 +1,39 @@
+.w4-contact-hero { padding: clamp(56px, 9vw, 120px) 0; }
+.w4-contact-hero-inner { max-width: 760px; }
+.w4-contact-hero-eyebrow { color: var(--brand-300); }
+.w4-contact-h1 { color: #fff; margin-top: 16px; }
+.w4-contact-lede { color: var(--ink-300); margin-top: 24px; }
+
+.w4-contact-grid { display: grid; gap: 56px; grid-template-columns: 3fr 2fr; }
+@media (max-width: 900px) { .w4-contact-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+.w4-contact-form-h2 { margin: 0; font-size: 1.4rem; }
+.w4-contact-form-sub { margin: 12px 0 24px; color: var(--ink-600); }
+
+.w4-honeypot { position: absolute; left: -9999px; width: 0; height: 0; opacity: 0; }
+
+.w4-form-row { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 560px) { .w4-form-row { grid-template-columns: 1fr; } }
+
+.w4-contact-submit { margin-top: 8px; padding: 14px 28px; }
+.w4-contact-disclaimer { margin-top: 12px; font-size: .82rem; color: var(--ink-500); }
+.w4-contact-result {
+  margin-top: 18px; padding: 14px 16px; border-radius: 10px;
+  font-size: .94rem;
+}
+.w4-contact-result.is-ok { background: #ecfdf5; border: 1px solid #a7f3d0; color: #064e3b; }
+.w4-contact-result.is-err { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+
+.w4-contact-sidebar { display: flex; flex-direction: column; gap: 20px; }
+.w4-contact-card {
+  padding: 22px; border-radius: var(--radius);
+  background: #fff; border: 1px solid var(--ink-200);
+}
+.w4-contact-card-alt { background: var(--ink-50); border-color: var(--ink-100); }
+.w4-contact-card-title { font-size: .9rem; font-weight: 700; margin: 0 0 16px; }
+.w4-contact-list { list-style: none; padding: 0; margin: 0; }
+.w4-contact-list li { margin: 10px 0; font-size: .92rem; }
+.w4-contact-list a { color: var(--ink-700); text-decoration: none; }
+.w4-contact-list a:hover { color: var(--primary); }
+.w4-contact-locations li { color: var(--ink-700); }
+.w4-contact-foot { margin-top: 16px; font-size: .8rem; color: var(--ink-600); }

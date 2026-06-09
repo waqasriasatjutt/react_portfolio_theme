@@ -1,0 +1,7 @@
+{
+  "name": "Way4 Integrations",
+  "slug": "w4-integrations",
+  "category": "Way4Tech",
+  "sequence": 90,
+  "description": "Pre-built integrations: 4-column grid of small horizontal cards with logo placeholder + name + category."
+}

@@ -1,0 +1,8 @@
+.w4-modules-grid { gap: 14px; }
+.w4-module-card { padding: 18px; display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.w4-module-card:hover { text-decoration: none; }
+.w4-module-head { display: flex; align-items: center; gap: 8px; }
+.w4-module-icon { font-size: 1.4rem; }
+.w4-module-chip { font-size: .66rem; padding: 3px 7px; }
+.w4-module-title { margin: 12px 0 4px; font-size: 1rem; font-weight: 700; }
+.w4-module-tagline { color: var(--ink-600); font-size: .8rem; line-height: 1.5; margin: 0; }

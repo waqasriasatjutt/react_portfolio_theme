@@ -1,0 +1,7 @@
+{
+  "name": "Way4 Modules Grid",
+  "slug": "w4-modules",
+  "category": "Way4Tech",
+  "sequence": 50,
+  "description": "Dense Odoo modules grid: 4-column small cards with icon, category chip, title, tagline."
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Way4Tech (React Portfolio Theme)",
+  "slug": "react-portfolio-theme",
+  "version": "1.0.0",
+  "description": "React/Next.js theme replicating the way4tech.com design system. Odoo purple brand + teal accent + Inter font. Header, hero, services, modules, solutions, products, case studies, integrations, why-us, FAQ, dynamic contact form, CTA, page header, and footer sections — fully editable.",
+  "colors": {
+    "primary": "#714B67",
+    "accent": "#00A09D",
+    "bg": "#ffffff",
+    "text": "#1a1230",
+    "muted": "#524e75",
+    "primary_dark": "#5C3D54",
+    "primary_light": "#875A7B",
+    "ink_50": "#f7f6f9",
+    "ink_100": "#ecebf2",
+    "ink_900": "#1a1230",
+    "ink_950": "#110a20"
+  },
+  "fonts": {
+    "body": "Inter",
+    "display": "Inter"
+  },
+  "extra_tokens": {
+    "radius": "14px",
+    "radius_lg": "24px",
+    "maxw": "1280px",
+    "gradient_primary": "linear-gradient(135deg, #875A7B 0%, #5C3D54 100%)",
+    "gradient_accent": "linear-gradient(135deg, #00A09D 0%, #714B67 100%)"
+  }
+}

@@ -1,0 +1,18 @@
+.w4-section-head {
+  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between;
+  gap: 20px; margin-bottom: 48px;
+}
+.w4-section-head-text { max-width: 720px; }
+.w4-section-h2 { margin-top: 12px; }
+.w4-section-lede { margin-top: 16px; }
+.w4-section-cta { white-space: nowrap; }
+
+.w4-services-grid { gap: 20px; }
+.w4-service-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.w4-service-card:hover { text-decoration: none; }
+.w4-service-head { display: flex; align-items: center; gap: 10px; }
+.w4-service-icon { font-size: 1.6rem; line-height: 1; }
+.w4-service-title { margin: 16px 0 8px; }
+.w4-service-tagline { color: var(--ink-600); font-size: .92rem; line-height: 1.55; margin: 0; flex: 1; }
+.w4-service-link { margin-top: 16px; font-size: .9rem; font-weight: 600; color: var(--primary); }
+.w4-service-card:hover .w4-service-link { color: var(--primary-dark); }

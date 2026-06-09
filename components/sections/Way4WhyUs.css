@@ -1,0 +1,11 @@
+.w4-whyus { background: var(--ink-900); color: #fff; }
+.w4-whyus h2, .w4-whyus h3 { color: #fff; }
+.w4-whyus-eyebrow { color: var(--brand-300); }
+.w4-whyus-lede { color: var(--ink-300); }
+
+.w4-whyus-grid { display: grid; gap: 40px; grid-template-columns: 1fr 1.2fr; align-items: start; }
+@media (max-width: 900px) { .w4-whyus-grid { grid-template-columns: 1fr; } }
+
+.w4-whyus-cards { gap: 18px; }
+.w4-whyus-card-title { font-size: 1rem; font-weight: 700; color: #fff; margin: 0; }
+.w4-whyus-card-desc { margin: 10px 0 0; color: var(--ink-300); font-size: .9rem; line-height: 1.55; }

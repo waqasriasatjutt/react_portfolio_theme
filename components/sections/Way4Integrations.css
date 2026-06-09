@@ -1,0 +1,12 @@
+.w4-int-grid { gap: 12px; margin-top: 40px; }
+.w4-int-card { padding: 14px; display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+.w4-int-card:hover { text-decoration: none; }
+.w4-int-logo {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 10px;
+  background: var(--brand-50); color: var(--primary);
+  font-weight: 800; font-size: .8rem;
+}
+.w4-int-name { display: block; font-weight: 600; font-size: .9rem; color: var(--text); }
+.w4-int-cat { display: block; font-size: .76rem; color: var(--ink-500); }
+.w4-int-footer { text-align: center; margin-top: 32px; }

@@ -1,0 +1,14 @@
+.w4-page-header { padding: clamp(48px, 7vw, 96px) 0 clamp(36px, 5vw, 64px); }
+.w4-page-header-dark { background: var(--ink-900); color: #fff; }
+.w4-page-header-dark .w4-page-header-h1 { color: #fff; }
+.w4-page-header-dark .w4-page-header-eyebrow { color: var(--brand-300); }
+.w4-page-header-dark .w4-page-header-lede { color: var(--ink-300); }
+.w4-page-header-gradient { background: var(--gradient-primary); color: #fff; }
+.w4-page-header-gradient .w4-page-header-h1 { color: #fff; }
+.w4-page-header-gradient .w4-page-header-eyebrow { color: var(--brand-200); }
+.w4-page-header-gradient .w4-page-header-lede { color: var(--brand-100); }
+.w4-page-header-light { background: var(--ink-50); }
+
+.w4-page-header-inner { max-width: 800px; }
+.w4-page-header-h1 { margin-top: 16px; }
+.w4-page-header-lede { margin-top: 20px; }
