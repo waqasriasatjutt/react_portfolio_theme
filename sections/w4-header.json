@@ -1,7 +1,7 @@
 {
-  "name": "Way4 Header",
+  "name": "Way4 Header (mega menu)",
   "slug": "w4-header",
   "category": "Way4Tech",
   "sequence": 10,
-  "description": "Sticky navigation header with logo, nav links, and CTA."
+  "description": "Sticky navigation header with 4 mega-menu dropdowns (Services, Modules, Solutions, Countries), flat links (Products/Pricing/Case Studies/Blog), WhatsApp + Get a Quote CTAs, and mobile hamburger."
 }
