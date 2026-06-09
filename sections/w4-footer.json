@@ -1,7 +1,7 @@
 {
-  "name": "Way4 Footer",
+  "name": "Way4 Footer (full)",
   "slug": "w4-footer",
   "category": "Way4Tech",
   "sequence": 999,
-  "description": "Site footer: brand + 4 link columns + contact strip + copyright."
+  "description": "Full site footer matching way4tech.com: 5-column main grid (brand + Services/Modules/Solutions/Countries), 5-category sub-row (Products/Integrations/Case Studies/Company/Resources), copyright bottom."
 }
