@@ -14,8 +14,10 @@ export default function Way4Header({
   nav_json = JSON.stringify([
     { label: "Services", href: "/services" },
     { label: "Modules", href: "/modules" },
+    { label: "Solutions", href: "/solutions" },
     { label: "Products", href: "/products" },
-    { label: "Industries", href: "/industries" },
+    { label: "Case studies", href: "/case-studies" },
+    { label: "Countries", href: "/countries" },
     { label: "Pricing", href: "/pricing" },
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
