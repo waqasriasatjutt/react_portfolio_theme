@@ -15,7 +15,7 @@ export default function Way4ContactForm({
   form_heading = "Send us a message",
   form_subheading = "We respond within 4 business hours.",
   // ── DYNAMIC ENDPOINT CONFIG — all editable in the visual builder ──
-  endpoint = "https://portal.way4tech.com/wp/api/lead",
+  endpoint = "/api/forms/contact",
   method = "POST",
   // headers — JSON string, e.g. '{"Content-Type":"application/json","X-Source":"way4tech.com"}'
   headers_json = '{"Content-Type":"application/json","Accept":"application/json"}',
